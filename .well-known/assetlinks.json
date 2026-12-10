@@ -1,1 +1,38 @@
-[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.moamengamer.fooddemo","sha256_cert_fingerprints":["64:95:BC:3E:7F:DF:F4:A4:92:5F:B0:FD:97:33:3B:EA:D4:08:4F:39:A6:A9:8B:A6:4E:FA:F6:93:17:F6:16:CB"]}}]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.moamengamer.fooddemo",
+      "sha256_cert_fingerprints": [
+        "64:95:BC:3E:7F:DF:F4:A4:92:5F:B0:FD:97:33:3B:EA:D4:08:4F:39:A6:A9:8B:A6:4E:FA:F6:93:17:F6:16:CB"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.moamengamer.fooddemo.restaurant",
+      "sha256_cert_fingerprints": [
+        "77:9D:25:C9:FF:D1:03:70:AF:75:8E:9E:F3:61:76:E8:53:45:C0:8C:1C:82:C7:E0:10:93:5C:E5:E3:8D:FA:8F"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.moamengamer.fooddemo.admin",
+      "sha256_cert_fingerprints": [
+        "C3:A9:62:43:F9:60:BA:38:B5:CE:54:8F:2E:00:65:96:E6:4A:88:1D:A9:3A:F0:D6:3B:9E:22:E6:C8:BC:2D:1C"
+      ]
+    }
+  }
+]
