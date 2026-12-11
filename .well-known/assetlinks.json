@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "io.github.moamengamer.fooddemo",
       "sha256_cert_fingerprints": [
-        "64:95:BC:3E:7F:DF:F4:A4:92:5F:B0:FD:97:33:3B:EA:D4:08:4F:39:A6:A9:8B:A6:4E:FA:F6:93:17:F6:16:CB"
+        "64:95:BC:3E:7F:DF:F4:A4:92:5F:B0:FD:97:33:3B:EA:D4:08:4F:39:A6:A9:8B:A6:4E:FA:F6:93:17:F6:16:CB",
+        "19:7E:0A:04:27:AB:D1:82:E5:CB:41:A1:AD:2A:5F:83:4D:49:E4:15:22:52:06:24:51:1B:9F:20:EE:D9:DE:12"
       ]
     }
   },
