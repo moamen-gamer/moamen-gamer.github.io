@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moamen-gamer.github.io/sitemap.xml

@@ -42,3 +42,13 @@ article.post p { color: #d4d8ea; margin-top: 4px; }
 .back { display: inline-block; margin-bottom: 18px; color: #7fd4ff; text-decoration: none; }
 footer { border-top: 1px solid #262c4a; padding: 24px 0; text-align: center; color: #8b91ad; }
 footer a { color: #7fd4ff; text-decoration: none; }
+
+/* --- إضافات: تذييل، أيقونة، صفحة 404 --- */
+.foot-links { margin-bottom: 10px; line-height: 2.2; }
+.foot-links a { margin: 0 4px; }
+.linklist { list-style: none; padding: 0; margin: 14px 0 0; }
+.linklist li { margin: 10px 0; }
+.linklist a { color: #ffd267; text-decoration: none; }
+.linklist a:hover { text-decoration: underline; }
+article.post a { color: #7fd4ff; }
+article.post .linklist a { color: #ffd267; }
