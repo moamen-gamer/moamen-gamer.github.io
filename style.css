@@ -52,3 +52,21 @@ footer a { color: #7fd4ff; text-decoration: none; }
 .linklist a:hover { text-decoration: underline; }
 article.post a { color: #7fd4ff; }
 article.post .linklist a { color: #ffd267; }
+
+/* --- جداول وقوائم المقالات --- */
+article.post table { width: 100%; border-collapse: collapse; margin: 14px 0 8px; font-size: .95rem; }
+article.post caption { caption-side: top; text-align: right; color: #8b91ad; font-size: .85rem; padding-bottom: 6px; }
+article.post th, article.post td { border: 1px solid #2c3355; padding: 8px 10px; text-align: center; }
+article.post th { background: #20263f; color: #ffd267; font-weight: 700; }
+article.post tbody tr:nth-child(even) td { background: #1d2237; }
+article.post td:first-child { color: #e8eaf2; font-weight: 700; }
+article.post ul, article.post ol { color: #d4d8ea; padding-right: 22px; margin: 8px 0; }
+article.post li { margin: 8px 0; }
+article.post .callout { background: #1d2237; border: 1px solid #2c3355; border-right: 4px solid #ffb020; border-radius: 10px; padding: 14px 16px; margin: 18px 0; }
+article.post .callout h4 { color: #ffb020; margin: 0 0 8px; font-size: 1.02rem; }
+article.post .callout p { margin-top: 0; }
+article.post .src { font-size: .88rem; color: #8b91ad; border-top: 1px solid #262c4a; padding-top: 10px; margin-top: 22px; }
+@media (max-width: 520px) {
+  article.post table { font-size: .85rem; }
+  article.post th, article.post td { padding: 6px 4px; }
+}
