@@ -70,3 +70,17 @@ article.post .src { font-size: .88rem; color: #8b91ad; border-top: 1px solid #26
   article.post table { font-size: .85rem; }
   article.post th, article.post td { padding: 6px 4px; }
 }
+
+/* --- كارت الكاتب في الصفحة الرئيسية --- */
+.author-card {
+  background: #181c30;
+  border: 1px solid #262c4a;
+  border-right: 4px solid #ffb020;
+  border-radius: 14px;
+  padding: 18px 22px;
+  margin-bottom: 22px;
+}
+.author-card h2 { margin: 0 0 8px; font-size: 1.15rem; color: #ffd267; }
+.author-card p { margin: 6px 0 0; color: #b9bed6; }
+.author-card a { color: #7fd4ff; text-decoration: none; }
+.author-card a:hover { text-decoration: underline; }
